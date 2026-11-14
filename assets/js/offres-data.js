@@ -72,7 +72,7 @@ const OFFRES = [
     ],
     infos: {
       visa: 'Conditions de visa selon réglementation en vigueur. Renseignements et assistance auprès de l’agence.',
-      aPrevoir: 'Passeport valide au moins 6 mois. Prix à partir de 175 000 DA, disponibilités et dates exactes à confirmer auprès de l’agence.'
+      aPrevoir: 'Passeport valide au moins 6 mois. Prix à partir de 175 000 DA, disponibilités et dates exactes à confirmer auprès de l’agence. Réservations WhatsApp : +213 561 63 26 26.'
     },
     populaire: true
   },
@@ -160,7 +160,7 @@ const OFFRES = [
       'Petits-déjeuners (buffet au Sorriso Hotel)',
       'Transferts et déplacements prévus au programme en autocar moderne',
       'Plus de 22 excursions et visites touristiques guidées',
-      'Guides touristiques professionnels parlant arabe',
+      'Guides touristiques professionnels',
       'Traitement du dossier de visa offert par l’agence',
       'Prise de rendez-vous pour le visa offerte par l’agence',
       '🎁 CADEAU 1 : Excursion offerte à Maşukiye & Sapanca',
@@ -187,7 +187,7 @@ const OFFRES = [
     ],
     infos: {
       visa: 'Traitement du dossier et prise de rendez-vous offerts. Frais consulaires de visa non inclus (conditions d’exemption selon l’âge et la nationalité).',
-      aPrevoir: 'Passeport valide au moins 6 mois. Téléphone / WhatsApp réservations : 0561 63 26 26.'
+      aPrevoir: 'Passeport valide au moins 6 mois. Téléphone / WhatsApp réservations : +213 561 63 26 26.'
     },
     populaire: true
   },
@@ -212,113 +212,113 @@ const OFFRES = [
       { label: 'Golf Résidence 4★ (Piscine couverte)', prix: 38000 }
     ],
     departures: [
-      { date: 'الرحلة 01 : Du 06 au 12 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
-      { date: 'الرحلة 02 : Du 13 au 19 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
-      { date: 'الرحلة 03 : Du 20 au 26 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
-      { date: 'الرحلة 04 : Du 27 novembre au 03 décembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 }
+      { date: 'Départ 01 : Du 06 au 12 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
+      { date: 'Départ 02 : Du 13 au 19 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
+      { date: 'Départ 03 : Du 20 au 26 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
+      { date: 'Départ 04 : Du 27 novembre au 03 décembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 }
     ],
     pricingGroups: [
       {
         title: 'Hôtel Sol Palmeras ★★★',
-        note: 'نصف إقامة + فندق إقتصادي وعائلي · موقع ممتاز',
+        note: 'Demi-pension · Hôtel économique et familial · Emplacement idéal',
         periods: [
           {
-            label: 'الأسعار / Tarifs',
+            label: 'Tarifs par personne',
             tarifs: [
-              { label: 'Adulte (الشخص الواحد)', prix: 26000 },
-              { label: 'Chambre individuelle (الغرفة الفردية)', prix: 32000 },
-              { label: '1er enfant < 12 ans sans siège (الطفل الأول بدون مقعد)', texte: 'Gratuit (مجانا)' },
-              { label: '2ème enfant < 12 ans (الطفل الثاني)', prix: 18000 }
+              { label: 'Adulte par personne', prix: 26000 },
+              { label: 'Chambre individuelle', prix: 32000 },
+              { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 18000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Tree House Resort ★★★',
-        note: 'نصف إقامة + موقع جميل وإقتصادي',
+        note: 'Demi-pension · Cadre agréable et économique',
         periods: [
           {
-            label: 'الأسعار / Tarifs',
+            label: 'Tarifs par personne',
             tarifs: [
-              { label: 'Adulte (الشخص الواحد)', prix: 29000 },
-              { label: 'Chambre individuelle (الغرفة الفردية)', prix: 40000 },
-              { label: '1er enfant < 12 ans sans siège (الطفل الأول بدون مقعد)', texte: 'Gratuit (مجانا)' },
-              { label: '2ème enfant < 12 ans (الطفل الثاني)', prix: 18000 }
+              { label: 'Adulte par personne', prix: 29000 },
+              { label: 'Chambre individuelle', prix: 40000 },
+              { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 18000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Soviva Resort ★★★',
-        note: 'نصف إقامة + موقع جميل وإقتصادي',
+        note: 'Demi-pension · Cadre agréable et économique',
         periods: [
           {
-            label: 'الأسعار / Tarifs',
+            label: 'Tarifs par personne',
             tarifs: [
-              { label: 'Adulte (الشخص الواحد)', prix: 30000 },
-              { label: 'Chambre individuelle (الغرفة الفردية)', prix: 45000 },
-              { label: '1er enfant < 12 ans sans siège (الطفل الأول بدون مقعد)', texte: 'Gratuit (مجانا)' },
-              { label: '2ème enfant < 12 ans (الطفل الثاني)', prix: 20000 }
+              { label: 'Adulte par personne', prix: 30000 },
+              { label: 'Chambre individuelle', prix: 45000 },
+              { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 20000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Marabout ★★★',
-        note: 'نصف إقامة + مسبح داخلي مغطى + عائلي وموقع ممتاز',
+        note: 'Demi-pension · Piscine intérieure chauffée · Familial, emplacement idéal',
         periods: [
           {
-            label: 'الأسعار / Tarifs',
+            label: 'Tarifs par personne',
             tarifs: [
-              { label: 'Adulte (الشخص الواحد)', prix: 33000 },
-              { label: 'Chambre individuelle (الغرفة الفردية)', prix: 45000 },
-              { label: '1er enfant < 12 ans sans siège (الطفل الأول بدون مقعد)', texte: 'Gratuit (مجانا)' },
-              { label: '2ème enfant < 12 ans (الطفل الثاني)', prix: 20000 }
+              { label: 'Adulte par personne', prix: 33000 },
+              { label: 'Chambre individuelle', prix: 45000 },
+              { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 20000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Hannibal Palace ★★★★',
-        note: 'نصف إقامة + مسبح داخلي مغطى + موقع ممتاز في القنطاوي',
+        note: 'Demi-pension · Piscine intérieure chauffée · Emplacement exceptionnel à Port El Kantaoui',
         periods: [
           {
-            label: 'الأسعار / Tarifs',
+            label: 'Tarifs par personne',
             tarifs: [
-              { label: 'Adulte (الشخص الواحد)', prix: 34000 },
-              { label: 'Chambre individuelle (الغرفة الفردية)', prix: 44000 },
-              { label: '1er enfant < 4 ans sans siège (الطفل الأول بدون مقعد)', texte: 'Gratuit (مجانا)' },
-              { label: '2ème enfant 4 à 12 ans (الطفل الثاني)', prix: 22000 }
+              { label: 'Adulte par personne', prix: 34000 },
+              { label: 'Chambre individuelle', prix: 44000 },
+              { label: '1er enfant < 4 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant 4 à 12 ans', prix: 22000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Kanta Resort ★★★★',
-        note: 'نصف إقامة + مسبح داخلي مغطى + عائلي وموقع ممتاز',
+        note: 'Demi-pension · Piscine intérieure chauffée · Familial, emplacement idéal',
         periods: [
           {
-            label: 'الأسعار / Tarifs',
+            label: 'Tarifs par personne',
             tarifs: [
-              { label: 'Adulte (الشخص الواحد)', prix: 36000 },
-              { label: 'Chambre individuelle (الغرفة الفردية)', prix: 48000 },
-              { label: '1er enfant < 6 ans sans siège (الطفل الأول بدون مقعد)', texte: 'Gratuit (مجانا)' },
-              { label: '2ème enfant < 12 ans (الطفل الثاني)', prix: 25000 }
+              { label: 'Adulte par personne', prix: 36000 },
+              { label: 'Chambre individuelle', prix: 48000 },
+              { label: '1er enfant < 6 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 25000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Golf Résidence ★★★★',
-        note: 'نصف إقامة + مسبح داخلي مغطى + عائلي وموقع ممتاز',
+        note: 'Demi-pension · Piscine intérieure chauffée · Familial, emplacement idéal',
         periods: [
           {
-            label: 'الأسعار / Tarifs',
+            label: 'Tarifs par personne',
             tarifs: [
-              { label: 'Adulte (الشخص الواحد)', prix: 38000 },
-              { label: 'Chambre individuelle (الغرفة الفردية)', prix: 53000 },
-              { label: '1er enfant < 6 ans sans siège (الطفل الأول بدون مقعد)', texte: 'Gratuit (مجانا)' },
-              { label: '2ème enfant < 12 ans (الطفل الثاني)', prix: 25000 }
+              { label: 'Adulte par personne', prix: 38000 },
+              { label: 'Chambre individuelle', prix: 53000 },
+              { label: '1er enfant < 6 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 25000 }
             ]
           }
         ]
@@ -377,43 +377,43 @@ const OFFRES = [
     ],
     voyageurs: 'Voyage organisé par bus tout confort',
     resume: 'Séjour de 5 nuits / 7 jours en Tunisie avec choix parmi 7 hôtels 3★ et 4★, demi-pension, excursions et départs d’Alger et Sétif.',
-    description: "رحلة منظمة إلى تونس الخضراء — سوسة والحمامات لمدة 05 ليالي و 07 أيام كاملة. إقامة مريحة في فنادق 3 و 4 نجوم مع نصف إقامة ومسابح مغطاة، ونقل بحافلات سياحية حديثة ومكيفة، وممثل مرافق من وكالتنا طيلة الرحلة.\n\nالإنطلاق من الجزائر العاصمة وسطيف مرورا بالبويرة، برج بوعريريج، قسنطينة، سكيكدة، عنابة والطارف.\nيمكنكم دفع 10 000 دج (مليون سنتيم) لتأكيد الحجز، وباقي المبلغ يوم الإنطلاق.",
+    description: "Voyage organisé en Tunisie — Sousse et Hammamet pour une durée de 5 nuits / 7 jours complets. Séjour confortable dans des hôtels 3 et 4 étoiles en formule demi-pension avec piscines couvertes chauffées, transport aller-retour en autocars modernes tout confort et climatisés, accompagnateur représentant notre agence durant tout le voyage.\n\nDéparts d’Alger et de Sétif en passant par Bouira, Bordj Bou Arreridj, Constantine, Skikda, Annaba et El Tarf.\nPossibilité de verser un acompte de 10 000 DA pour confirmer votre réservation, le solde le jour du départ.",
     inclus: [
-      'إقامة 05 ليالي / 07 أيام كاملة بالفندق المختار',
-      'نصف إقامة (Demi-pension : فطور الصباح وعشاء) على حسب الفندق',
-      'النقل ذهاب وإياب في حافلات سياحية حديثة، مريحة ومكيفة',
-      'ممثل ومرشد عن وكالة Access Tourisme يرافقكم طيلة الرحلة ذهاباً وإياباً',
-      'رحلات ترفيهية مجانية شاملة في البرنامج :',
-      '• زيارة مدينة نابل التقليدية وحرفيي الفخار والأسواق',
-      '• جولة ساحرة في بلاد العربي وسوق سوسة العتيق',
-      '• زيارة المارينا ومنتجع ياسمين الحمامات'
+      'Hébergement 5 nuits / 7 jours complets dans l’hôtel sélectionné',
+      'Demi-pension (petit-déjeuner et dîner) selon l’hôtel choisi',
+      'Transport aller-retour en autocar grand tourisme moderne et climatisé',
+      'Accompagnateur et guide représentant Access Tourisme durant tout le séjour',
+      'Excursions et sorties touristiques gratuites incluses au programme :',
+      '• Visite de la ville artisanale de Nabeul (poterie et marchés traditionnels)',
+      '• Promenade dans la médina historique de Sousse (Blad El Arabi)',
+      '• Découverte de la marina et de la station balnéaire de Yasmine Hammamet'
     ],
     nonInclus: [
-      'رحلة بحرية ترفيهية على متن سفينة القراصنة (إختيارية)',
-      'تذاكر مدينة الألعاب الترفيهية « قرطاج لاند الحمامات » (إختيارية)',
-      'رحلة ترفيهية إلى سيدي بوسعيد وتونس العاصمة (إختيارية)',
-      'المصاريف الشخصية والمشروبات'
+      'Balade en mer à bord du bateau pirate (en option)',
+      'Entrée au parc d’attractions Carthage Land Hammamet (en option)',
+      'Excursion à Sidi Bou Saïd et Tunis capitale (en option)',
+      'Dépenses personnelles et boissons'
     ],
     programme: [
       {
-        jour: 'Jour 1 / اليوم 1',
-        titre: 'الإنطلاق نحو تونس / Départ vers la Tunisie',
-        detail: 'الانطلاق من الجزائر العاصمة وسطيف مرورا بمدن الشرق الجزائري (البويرة، برج بوعريريج، قسنطينة، سكيكدة، عنابة، الطارف). عبور الحدود في أجواء مريحة برفقة مرشد الوكالة.'
+        jour: 'Jour 1',
+        titre: 'Départ vers la Tunisie',
+        detail: 'Départ d’Alger et de Sétif avec ramassage le long de l’axe autoroutier est-ouest (Bouira, Bordj Bou Arreridj, Constantine, Skikda, Annaba, El Tarf). Passage des formalités frontalières dans une ambiance conviviale avec l’assistance de notre représentant.'
       },
       {
-        jour: 'Jours 2–6 / الأيام 2 إلى 6',
-        titre: 'إقامة ممتعة وجولات سياحية / Séjour & Excursions',
-        detail: 'الوصول إلى سوسة وتوزيع الغرف حسب الفندق المختار. الاستمتاع بنصف إقامة والمرافق الترفيهية والمسابح المغطاة. جولات سياحية مجانية لزيارة مدينة نابل، المدينة العتيقة (بلاد العربي بسوسة)، وياسمين الحمامات، مع إمكانية المشاركة في الأنشطة الاختيارية (سفينة القراصنة، قرطاج لاند، وسيدي بوسعيد).'
+        jour: 'Jours 2 à 6',
+        titre: 'Séjour détente, hôtel & excursions',
+        detail: 'Arrivée à Sousse, installation dans vos chambres selon l’hôtel retenu. Profitez de la formule demi-pension et des piscines couvertes chauffées. Sorties gratuites incluses pour visiter Nabeul, la vieille ville de Sousse (Blad El Arabi) et Yasmine Hammamet, avec possibilité de participer aux activités optionnelles (croisière bateau pirate, Carthage Land, Sidi Bou Saïd).'
       },
       {
-        jour: 'Jour 7 / اليوم 7',
-        titre: 'العودة إلى أرض الوطن / Retour en Algérie',
-        detail: 'تسجيل المغادرة من الفندق وبدء رحلة العودة في الحافلة المكيفة إلى الجزائر وسطيف مع أجمل الذكريات.'
+        jour: 'Jour 7',
+        titre: 'Retour en Algérie',
+        detail: 'Check-out de l’hôtel et prise en charge pour le trajet retour vers l’Algérie dans nos autocars climatisés avec plein de magnifiques souvenirs.'
       }
     ],
     infos: {
-      visa: 'بدون تأشيرة للمواطنين الجزائريين (جواز سفر ساري المفعول).',
-      aPrevoir: 'تسهيلات التسجيل عبر الواتساب ودفع مبلغ التسبيق (10 000 دج) عبر CCP أو BaridiMob دون الحاجة للتنقل.'
+      visa: 'Sans visa pour les ressortissants algériens (passeport en cours de validité).',
+      aPrevoir: 'Inscriptions faciles par WhatsApp : acompte de 10 000 DA par CCP ou BaridiMob sans besoin de vous déplacer. Réservations : +213 561 63 26 26.'
     },
     populaire: true
   },
@@ -518,7 +518,7 @@ const OFFRES = [
     ],
     infos: {
       visa: 'Visa électronique inclus dans le tarif du voyage (obtenu directement par notre agence).',
-      aPrevoir: 'Passeport valide au moins 6 mois. Prévoir vêtements chauds d’hiver pour les soirées et le Caucase.'
+      aPrevoir: 'Passeport valide au moins 6 mois. Prévoir vêtements chauds d’hiver pour les soirées et le Caucase. Réservations WhatsApp : +213 561 63 26 26.'
     },
     populaire: true
   },
@@ -580,7 +580,252 @@ const OFFRES = [
     ],
     infos: {
       visa: 'Exemption de visa pour les ressortissants algériens (séjour touristique jusqu’à 90 jours avec passeport valide).',
-      aPrevoir: 'Passeport en cours de validité d’au moins 6 mois. Réservations par téléphone ou WhatsApp au 0561 63 26 26 / 0561 63 25 25.'
+      aPrevoir: 'Passeport en cours de validité d’au moins 6 mois. Réservations par téléphone ou WhatsApp au +213 561 63 26 26.'
+    },
+    populaire: true
+  },
+
+  /* ------------------------------- CHINE ------------------------------ */
+  {
+    id: 'chine-circuit-decembre-2026',
+    destination: 'Chine — Circuit Impérial & Moderne',
+    pays: 'Chine',
+    categorie: 'Asie',
+    image: 'assets/img/destinations/chine.jpg',
+    duree: '12 jours / 10 nuits',
+    depart: 'Du 23/12/2026 au 03/01/2027 — Pékin, Hangzhou, Suzhou & Shanghai',
+    prix: 449000,
+    pricing: [
+      { label: 'Adulte en chambre double (par personne)', prix: 449000 },
+      { label: 'Chambre individuelle (single)', prix: 519000 },
+      { label: 'Enfant de 6 à 12 ans avec lit', prix: 429000 },
+      { label: 'Enfant de 2 à 6 ans sans lit', prix: 405000 },
+      { label: 'Bébé (< 2 ans)', prix: 50000 }
+    ],
+    departures: [
+      {
+        date: 'Du 23/12/2026 au 03/01/2027',
+        duree: '12 jours / 10 nuits',
+        compagnie: 'Qatar Airways',
+        statut: 'Spécial Réveillon',
+        prix: 449000
+      }
+    ],
+    hotels: [
+      {
+        nom: 'Beijing Novotel Chinese',
+        ville: 'Pékin (3 nuits)',
+        etoiles: 4,
+        formule: 'Petit-déjeuner inclus',
+        images: []
+      },
+      {
+        nom: 'SSAW Boutique Hotel East Railway Station',
+        ville: 'Hangzhou (2 nuits)',
+        etoiles: 4,
+        formule: 'Petit-déjeuner inclus',
+        images: []
+      },
+      {
+        nom: 'Rosso Holiday Hotel',
+        ville: 'Suzhou (1 nuit)',
+        etoiles: 4,
+        formule: 'Petit-déjeuner inclus',
+        images: []
+      },
+      {
+        nom: 'Xinjinqiao Holiday Inn Express',
+        ville: 'Shanghai (4 nuits)',
+        etoiles: 4,
+        formule: 'Petit-déjeuner inclus',
+        images: []
+      }
+    ],
+    voyageurs: 'Grand circuit touristique accompagné',
+    resume: 'Un circuit exceptionnel de 12 jours entre patrimoine historique millénaire, traditions chinoises et gratte-ciel futuristes.',
+    description: "Access Tourisme vous propose un voyage d’exception au cœur de l’Empire du Milieu du 23 décembre 2026 au 03 janvier 2027. Un itinéraire inoubliable reliant les quatre joyaux incontournables de la Chine : Pékin (3 nuits), Hangzhou (2 nuits), Suzhou (1 nuit) et Shanghai (4 nuits).\n\nVols avec Qatar Airways, hébergement en hôtels de qualité avec petits-déjeuners, déplacements intérieurs en TGV rapide et autocars climatisés, frais d'invitation de visa inclus, ainsi qu'un double accompagnement assuré par un guide local et un assistant algérien. Plusieurs déjeuners et dîners halal sont également inclus au fil des étapes !",
+    inclus: [
+      'Billet d’avion aller-retour avec la prestigieuse compagnie Qatar Airways',
+      '10 nuits d’hébergement en hôtels 4★ sélectionnés :',
+      '• Pékin (3 nuits) : Hôtel Beijing Novotel Chinese',
+      '• Hangzhou (2 nuits) : SSAW Boutique Hotel East Railway Station',
+      '• Suzhou (1 nuit) : ROSSO Holiday Hotel',
+      '• Shanghai (4 nuits) : Xinjinqiao Holiday Inn Express',
+      'Formule petit-déjeuner quotidien + plusieurs déjeuners et dîners halal inclus',
+      'Tous les transferts Aéroport ⇄ Hôtel ⇄ Aéroport',
+      'Déplacements inter-villes confortables en train à grande vitesse (TGV) et autocars modernes',
+      'Frais d’invitation pour le dossier de visa inclus',
+      'Double accompagnement : guide professionnel local et assistant algérien dédié',
+      'Pékin : Place Tian’anmen, Cité Interdite, Grande Muraille de Chine et shopping à Wangfujing',
+      'Hangzhou : Découverte du lac de l’Ouest, croisière en bateau, rue historique Hefang et tradition du thé chinois',
+      'Suzhou : Jardins traditionnels chinois, quartiers historiques et visite d’une fabrique de soie',
+      'Shanghai : Découverte du Bund et de ses gratte-ciel, shopping sur Nanjing Road et village d’eau traditionnel de Zhujiajiao'
+    ],
+    nonInclus: [
+      'Frais consulaires de visa pour la Chine',
+      'Repas non mentionnés au programme',
+      'Dépenses personnelles et pourboires'
+    ],
+    programme: [
+      {
+        jour: 'Pékin (3 nuits)',
+        titre: 'La Cité Impériale & La Grande Muraille',
+        detail: 'Arrivée dans la capitale historique. Visite de la grandiose place Tian’anmen et exploration de la légendaire Cité Interdite. Excursion inoubliable sur l’une des sept merveilles du monde : la Grande Muraille de Chine. Soirée animée et shopping sur la célèbre avenue piétonne de Wangfujing.'
+      },
+      {
+        jour: 'Hangzhou (2 nuits)',
+        titre: 'Le Lac de l’Ouest & Les Collines de Thé',
+        detail: 'Départ en TGV vers Hangzhou, surnommée le paradis terrestre. Découverte panoramique du magnifique Lac de l’Ouest et promenade relaxante en bateau sur ses eaux calmes. Balade immersive dans la rue historique et animée de Hefang et initiation à l’art du thé traditionnel chinois.'
+      },
+      {
+        jour: 'Suzhou (1 nuit)',
+        titre: 'La Venise d’Orient & L’Art de la Soie',
+        detail: 'Trajet vers Suzhou, réputée pour ses canaux et ses chefs-d’œuvre d’architecture paysagère. Visite des fameux jardins traditionnels classés au patrimoine mondial de l’UNESCO, promenade dans les vieux quartiers au bord de l’eau et visite guidée d’une fabrique artisanale de soie.'
+      },
+      {
+        jour: 'Shanghai (4 nuits)',
+        titre: 'Mégalopole du Futur & Village Flottant de Zhujiajiao',
+        detail: 'Installation à Shanghai pour célébrer la fin d’année. Promenade spectaculaire sur le Bund face à la skyline futuriste de Pudong. Shopping frénétique sur la prestigieuse Nanjing Road. Excursion pittoresque dans le village aquatique traditionnel de Zhujiajiao avec ses ponts en pierre et ses canaux séculaires. Transfert aéroport et vol retour avec Qatar Airways.'
+      }
+    ],
+    infos: {
+      visa: 'Frais d’invitation inclus par l’agence. Dossier de visa : scan du passeport, photo fichier source, attestation de travail ou registre de commerce, extrait de casier judiciaire récent, relevé bancaire (minimum 3 000 €).',
+      aPrevoir: 'Passeport valide au moins 6 mois. Réservations par téléphone et WhatsApp : +213 561 63 26 26.'
+    },
+    populaire: true
+  },
+
+  /* ------------------------------- QATAR ------------------------------ */
+  {
+    id: 'doha-qatar-2026',
+    destination: 'Doha — Qatar',
+    pays: 'Qatar',
+    categorie: 'International',
+    image: 'assets/img/destinations/doha.jpg',
+    duree: '8 jours / 7 nuits',
+    depart: 'Novembre & Décembre 2026 — 4 départs (Hôtel Al Najada 5★ by Tivoli)',
+    prix: 259000,
+    pricing: [
+      { label: 'Novembre — Adulte en chambre double (par personne)', prix: 259000 },
+      { label: 'Novembre — Chambre single', prix: 334000 },
+      { label: 'Décembre — Adulte en chambre double (par personne)', prix: 275000 },
+      { label: 'Décembre — Chambre single', prix: 370000 },
+      { label: 'Enfant de 2 à 11 ans sans lit (Nov / Déc)', prix: 162000 },
+      { label: 'Enfant de 2 à 11 ans avec lit (Novembre)', prix: 239000 },
+      { label: 'Enfant de 2 à 11 ans avec lit (Décembre)', prix: 245000 },
+      { label: 'Bébé (< 2 ans)', prix: 45000 }
+    ],
+    departures: [
+      { date: 'Du 20/11 au 28/11/2026', duree: '8 jours / 7 nuits', compagnie: 'Qatar Airways', hotel: 'Al Najada by Tivoli 5★', prix: 259000 },
+      { date: 'Du 20/12 au 28/12/2026', duree: '8 jours / 7 nuits', compagnie: 'Qatar Airways', hotel: 'Al Najada by Tivoli 5★', prix: 275000 },
+      { date: 'Du 27/12/2026 au 04/01/2027', duree: '8 jours / 7 nuits (Nouvel An)', compagnie: 'Qatar Airways', hotel: 'Al Najada by Tivoli 5★', prix: 275000 },
+      { date: 'Du 27/12/2026 au 05/01/2027', duree: '9 jours / 8 nuits (Nouvel An)', compagnie: 'Qatar Airways', hotel: 'Al Najada by Tivoli 5★', prix: 275000 }
+    ],
+    pricingGroups: [
+      {
+        title: 'Tarifs Package — Novembre 2026',
+        note: 'Hôtel Al Najada Doha by Tivoli 5★ · Petit-déjeuner inclus',
+        periods: [
+          {
+            label: 'Départ Novembre (20/11 au 28/11)',
+            tarifs: [
+              { label: 'Par personne en chambre double', prix: 259000 },
+              { label: 'Chambre single (individuelle)', prix: 334000 },
+              { label: 'Enfant de 2 à 11 ans sans lit', prix: 162000 },
+              { label: 'Enfant de 2 à 11 ans avec lit', prix: 239000 },
+              { label: 'Bébé (< 2 ans)', prix: 45000 }
+            ]
+          }
+        ]
+      },
+      {
+        title: 'Tarifs Package — Décembre 2026',
+        note: 'Hôtel Al Najada Doha by Tivoli 5★ · Petit-déjeuner inclus',
+        periods: [
+          {
+            label: 'Départs Décembre & Nouvel An',
+            tarifs: [
+              { label: 'Par personne en chambre double', prix: 275000 },
+              { label: 'Chambre single (individuelle)', prix: 370000 },
+              { label: 'Enfant de 2 à 11 ans sans lit', prix: 162000 },
+              { label: 'Enfant de 2 à 11 ans avec lit', prix: 245000 },
+              { label: 'Bébé (< 2 ans)', prix: 45000 }
+            ]
+          }
+        ]
+      }
+    ],
+    hotels: [
+      {
+        nom: 'Al Najada Doha Hotel by Tivoli',
+        ville: 'Doha centre (près de Souq Waqif)',
+        etoiles: 5,
+        formule: '7 nuits · Petit-déjeuner buffet inclus',
+        images: []
+      }
+    ],
+    voyageurs: 'Séjour organisé de luxe en hôtel 5★',
+    resume: '8 jours / 7 nuits à Doha avec Qatar Airways, hébergement au prestigieux Al Najada by Tivoli 5★, visa et assurance inclus.',
+    description: "Access Tourisme vous invite à découvrir la modernité et l’élégance de Doha lors d'un séjour organisé de 8 jours / 7 nuits dans le somptueux hôtel Al Najada Doha by Tivoli 5★. Vols aller-retour Alger–Doha–Alger avec Qatar Airways, transferts privés aéroport-hôtel-aéroport, petits-déjeuners gourmands, visa d'entrée au Qatar et assurance voyage inclus, complétés par un fabuleux programme d'excursions.",
+    inclus: [
+      'Billet d’avion aller-retour Alger–Doha–Alger avec Qatar Airways',
+      'Séjour de 8 jours / 7 nuits à Doha',
+      'Hébergement en chambre de luxe à l’Hôtel Al Najada Doha by Tivoli 5★',
+      'Petits-déjeuners buffets inclus pendant tout le séjour',
+      'Tous les transferts Aéroport ⇄ Hôtel ⇄ Aéroport',
+      'Visa d’entrée pour le Qatar inclus',
+      'Assurance de voyage internationale incluse',
+      'Jour 1 : Visite de Souq Waqif, la corniche de Doha, le Musée d’Art Islamique, le vieux port et West Bay avec ses tours illuminées',
+      'Jour 2 : Visite du village culturel de Katara, The Pearl, Lusail City et Villaggio Mall',
+      'Jour 3 : Safari dans le désert avec sandboarding sur les dunes'
+    ],
+    nonInclus: [
+      'Quad et dîner barbecue dans le désert (en extra facultatif)',
+      'Journée complète au parc aquatique Meryal Waterpark (en extra facultatif)',
+      'Journée détente et activités nautiques à l’île Al Safliya (en extra facultatif)',
+      'Déjeuners et dîners non mentionnés',
+      'Dépenses personnelles'
+    ],
+    programme: [
+      {
+        jour: 'Jour 1',
+        titre: 'Arrivée à Doha & Immersion traditionnelle',
+        detail: 'Accueil à l’aéroport par notre équipe et transfert à l’hôtel Al Najada by Tivoli 5★. Visite animée de Souq Waqif avec ses ruelles parfumées, balade sur la splendide Corniche de Doha, découverte architecturale du Musée d’Art Islamique, du Vieux Port de Doha et de la skyline spectaculaire de West Bay.'
+      },
+      {
+        jour: 'Jour 2',
+        titre: 'Katara, The Pearl, Lusail City & Villaggio',
+        detail: 'Découverte du village culturel de Katara avec ses galeries et son amphithéâtre, traversée de l’île artificielle The Pearl, exploration de la ville ultramoderne de Lusail et session shopping et divertissement au prestigieux Villaggio Mall inspiré de Venise.'
+      },
+      {
+        jour: 'Jour 3',
+        titre: 'Aventure Safari dans le désert & Sandboarding',
+        detail: 'Excursion palpitante dans les dunes dorées du désert qatari. Descente des dunes en sandboarding. Possibilité de faire du quad et de savourer un dîner oriental dans le camp du désert (en extra).'
+      },
+      {
+        jour: 'Jour 4',
+        titre: 'Sensations au parc aquatique Meryal',
+        detail: 'Journée complète de détente et de sensations fortes au parc aquatique géant Meryal Waterpark (activité en extra).'
+      },
+      {
+        jour: 'Jour 5',
+        titre: 'Journée libre',
+        detail: 'Journée libre pour vos découvertes personnelles, vos achats au Souq Waqif ou vos moments de détente au bord de la piscine de l’hôtel 5★.'
+      },
+      {
+        jour: 'Jour 6',
+        titre: 'Détente à l’Île Al Safliya',
+        detail: 'Journée farniente, baignade et activités marines sur la superbe île Al Safliya face aux gratte-ciel de Doha (activité en extra).'
+      },
+      {
+        jour: 'Jours 7 & 8',
+        titre: 'Derniers instants & Vol retour',
+        detail: 'Dernières emplettes, check-out de l’hôtel, transfert privé vers l’aéroport international Hamad et vol retour vers Alger avec Qatar Airways.'
+      }
+    ],
+    infos: {
+      visa: 'Visa d’entrée pour le Qatar et assurance de voyage inclus dans le forfait. Documents requis : scan du passeport valide et photo d’identité numérisée au scanner.',
+      aPrevoir: 'Passeport valide au moins 6 mois. Réservations par téléphone et WhatsApp : +213 561 63 26 26.'
     },
     populaire: true
   }
