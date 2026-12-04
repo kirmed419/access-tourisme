@@ -664,7 +664,7 @@
         var phones = (agency.telephones || []).map(function (phone) {
           var msg = 'Bonjour Access Tourisme, je souhaite des informations auprès de ' + agency.nom + '.';
           return '<span class="agency-phone"><a href="' + phoneHref(phone.international) + '">' + esc(phone.affiche) + '</a>' +
-            '<a class="agency-phone__wa" href="' + waLinkFor(phone.international, msg) + '" target="_blank" rel="noopener">WhatsApp</a></span>';
+            '<a class="agency-phone__wa" href="' + waLink(msg) + '" target="_blank" rel="noopener">WhatsApp</a></span>';
         }).join('');
         return '<li class="agency-contact"><span class="ci-icon">' + icon('pin') + '</span><div><b>' + esc(agency.nom) + '</b>' +
           '<span>' + esc(agency.adresse) + ', ' + esc(agency.ville) + '</span>' +
