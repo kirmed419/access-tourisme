@@ -288,9 +288,26 @@
         '<a class="btn btn-gold" href="offres.html">Voir toutes nos offres</a></div>';
       return;
     }
-    document.title = o.destination + ' — Access Tourisme';
+    var offerTitle = o.destination + ' (' + o.pays + ') — Access Tourisme';
+    var offerUrl = 'https://access-tourism.vercel.app/offre.html?id=' + encodeURIComponent(o.id);
+    var offerImg = 'https://access-tourism.vercel.app/' + o.image;
+    document.title = offerTitle;
     var metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute('content', o.resume);
+    if (metaDesc) metaDesc.setAttribute('content', o.resume + ' À partir de ' + fmtPrice(o.prix) + '. Réservation WhatsApp.');
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute('href', offerUrl);
+    [
+      ['meta[property="og:title"]', offerTitle],
+      ['meta[property="og:description"]', o.resume],
+      ['meta[property="og:url"]', offerUrl],
+      ['meta[property="og:image"]', offerImg],
+      ['meta[name="twitter:title"]', offerTitle],
+      ['meta[name="twitter:description"]', o.resume],
+      ['meta[name="twitter:image"]', offerImg]
+    ].forEach(function (pair) {
+      var el = document.querySelector(pair[0]);
+      if (el) el.setAttribute('content', pair[1]);
+    });
 
     var incl = o.inclus.map(function (i) { return '<li>' + icon('check') + '<span>' + esc(i) + '</span></li>'; }).join('');
     var nonIncl = o.nonInclus.map(function (i) { return '<li>' + icon('x') + '<span>' + esc(i) + '</span></li>'; }).join('');
@@ -719,36 +736,115 @@
   }
 
   /* ============ DONNÉES STRUCTURÉES (SEO) ============ */
-  function buildStructuredData() {
-    if (document.body.dataset.page !== 'home') return;
+  function appendJsonLd(obj) {
     var s = document.createElement('script');
     s.type = 'application/ld+json';
-    s.textContent = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'TravelAgency',
-      name: 'Access Tourisme',
-      telephone: CFG.telephone,
-      email: CFG.email,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: CFG.adresse,
-        addressLocality: CFG.ville
-      },
-      department: agencies().map(function (agency) {
-        return {
-          '@type': 'TravelAgency',
-          name: agency.nom,
-          telephone: (agency.telephones || []).map(function (phone) { return '+' + phone.international; }),
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: agency.adresse,
-            addressLocality: agency.ville,
-            addressCountry: 'DZ'
-          }
-        };
-      })
-    });
+    s.textContent = JSON.stringify(obj);
     document.head.appendChild(s);
+  }
+
+  function buildStructuredData() {
+    var base = 'https://access-tourism.vercel.app';
+    var page = document.body.dataset.page;
+
+    if (page === 'home' || page === 'contact') {
+      appendJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'TravelAgency',
+        name: 'Access Tourisme',
+        url: base + '/',
+        logo: base + '/assets/img/site/logo-symbol-hero-768.png',
+        image: base + '/assets/img/site/hero.jpg',
+        telephone: '+' + waNumber(),
+        email: CFG.email,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: CFG.adresse,
+          addressLocality: 'Alger',
+          addressCountry: 'DZ'
+        },
+        areaServed: 'DZ',
+        sameAs: Object.keys(CFG.social || {}).map(function (k) { return CFG.social[k]; }).filter(function (u) { return u && u !== '#'; }),
+        department: agencies().map(function (agency) {
+          return {
+            '@type': 'TravelAgency',
+            name: agency.nom,
+            telephone: (agency.telephones || []).map(function (phone) { return '+' + phone.international; }),
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: agency.adresse,
+              addressLocality: agency.ville,
+              addressCountry: 'DZ'
+            }
+          };
+        })
+      });
+    }
+
+    if ((page === 'home' || page === 'offres') && OFFRES.length) {
+      appendJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'Offres de voyage Access Tourisme',
+        itemListElement: OFFRES.map(function (o, idx) {
+          return {
+            '@type': 'ListItem',
+            position: idx + 1,
+            item: {
+              '@type': 'TouristTrip',
+              name: o.destination,
+              description: o.resume,
+              image: base + '/' + o.image,
+              url: base + '/offre.html?id=' + encodeURIComponent(o.id),
+              offers: {
+                '@type': 'Offer',
+                price: o.prix,
+                priceCurrency: 'DZD',
+                availability: 'https://schema.org/InStock'
+              }
+            }
+          };
+        })
+      });
+    }
+
+    if (page === 'offre') {
+      var o = getOffre(param('id'));
+      if (o) {
+        var offerUrl = base + '/offre.html?id=' + encodeURIComponent(o.id);
+        appendJsonLd({
+          '@context': 'https://schema.org',
+          '@type': 'TouristTrip',
+          name: o.destination,
+          description: o.resume,
+          image: base + '/' + o.image,
+          url: offerUrl,
+          touristType: o.voyageurs,
+          provider: {
+            '@type': 'TravelAgency',
+            name: 'Access Tourisme',
+            url: base + '/',
+            telephone: '+' + waNumber()
+          },
+          offers: {
+            '@type': 'Offer',
+            price: o.prix,
+            priceCurrency: 'DZD',
+            availability: 'https://schema.org/InStock',
+            url: offerUrl
+          }
+        });
+        appendJsonLd({
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Accueil', item: base + '/' },
+            { '@type': 'ListItem', position: 2, name: 'Nos offres', item: base + '/offres.html' },
+            { '@type': 'ListItem', position: 3, name: o.destination, item: offerUrl }
+          ]
+        });
+      }
+    }
   }
 
   /* ============================ DÉMARRAGE ============================ */

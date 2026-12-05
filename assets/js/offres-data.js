@@ -6,151 +6,131 @@ const OFFRES = [
 
   /* ----------------------------- TUNISIE ----------------------------- */
   {
-    id: 'tunisie-sousse-novembre-2026',
-    destination: 'Tunisie — Sousse & Hammamet (Par Bus)',
+    id: 'tunisie-sousse-decembre-2026',
+    destination: 'Tunisie — Sousse & Hammamet (Vacances d’Hiver par Bus)',
     pays: 'Tunisie',
     categorie: 'International',
     image: 'assets/img/destinations/tunisie.jpg',
-    duree: '7 jours / 5 nuits',
-    depart: '4 départs en novembre / décembre 2026 — Départs d’Alger et Sétif',
-    prix: 26000,
+    duree: '7 jours / 6 nuits',
+    depart: '2 départs vacances d’hiver : 17 → 24 décembre 2026 et 25 décembre 2026 → 01 janvier 2027 — Départs d’Alger et Sétif',
+    prix: 35000,
     pricing: [
-      { label: 'Sol Palmeras 3★ (Demi-pension)', prix: 26000 },
-      { label: 'Tree House Resort 3★ (Demi-pension)', prix: 29000 },
-      { label: 'Soviva Resort 3★ (Demi-pension)', prix: 30000 },
-      { label: 'Hôtel Marabout 3★ (Piscine couverte)', prix: 33000 },
-      { label: 'Hannibal Palace 4★ (Piscine couverte)', prix: 34000 },
-      { label: 'Hôtel Kanta Resort 4★ (Piscine couverte)', prix: 36000 },
-      { label: 'Golf Résidence 4★ (Piscine couverte)', prix: 38000 }
+      { label: 'Soviva Resort 3★ (Demi-pension)', prix: 35000 },
+      { label: 'Hôtel Marabout 3★ (Piscine intérieure)', prix: 40000 },
+      { label: 'Hannibal Palace 4★ (Piscine intérieure)', prix: 40000 },
+      { label: 'Golf Résidence 4★ (Piscine intérieure)', prix: 45000 },
+      { label: 'Orient Palace 4★ (Pieds dans l’eau)', prix: 48000 }
     ],
     departures: [
-      { date: 'Départ 01 : Du 06 au 12 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
-      { date: 'Départ 02 : Du 13 au 19 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
-      { date: 'Départ 03 : Du 20 au 26 novembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 },
-      { date: 'Départ 04 : Du 27 novembre au 03 décembre 2026', duree: '7 jours / 5 nuits', statut: 'Disponible', prix: 26000 }
+      { date: 'Départ 01 : Du 17 au 24 décembre 2026', duree: '7 jours / 6 nuits', statut: 'Disponible', prix: 35000 },
+      { date: 'Départ 02 : Du 25 décembre 2026 au 01 janvier 2027', duree: '7 jours / 6 nuits (Nouvel An)', statut: 'Disponible', prix: 35000 }
     ],
     pricingGroups: [
       {
-        title: 'Hôtel Sol Palmeras ★★★',
-        note: 'Demi-pension · Hôtel économique et familial · Emplacement idéal',
-        periods: [
-          {
-            label: 'Tarifs par personne',
-            tarifs: [
-              { label: 'Adulte par personne', prix: 26000 },
-              { label: 'Chambre individuelle', prix: 32000 },
-              { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
-              { label: '2ème enfant < 12 ans', prix: 18000 }
-            ]
-          }
-        ]
-      },
-      {
-        title: 'Hôtel Tree House Resort ★★★',
-        note: 'Demi-pension · Cadre agréable et économique',
-        periods: [
-          {
-            label: 'Tarifs par personne',
-            tarifs: [
-              { label: 'Adulte par personne', prix: 29000 },
-              { label: 'Chambre individuelle', prix: 40000 },
-              { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
-              { label: '2ème enfant < 12 ans', prix: 18000 }
-            ]
-          }
-        ]
-      },
-      {
         title: 'Hôtel Soviva Resort ★★★',
-        note: 'Demi-pension · Cadre agréable et économique',
+        note: 'Demi-pension · Hôtel économique avec un excellent emplacement',
         periods: [
           {
-            label: 'Tarifs par personne',
+            label: 'Départ 01 : Du 17 au 24 décembre 2026',
             tarifs: [
-              { label: 'Adulte par personne', prix: 30000 },
-              { label: 'Chambre individuelle', prix: 45000 },
+              { label: 'Adulte par personne', prix: 35000 },
+              { label: 'Chambre individuelle', prix: 50000 },
               { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
-              { label: '2ème enfant < 12 ans', prix: 20000 }
+              { label: '2ème enfant < 12 ans', prix: 23000 }
+            ]
+          },
+          {
+            label: 'Départ 02 : Du 25 décembre 2026 au 01 janvier 2027',
+            tarifs: [
+              { label: 'Adulte par personne', prix: 35000 },
+              { label: 'Chambre individuelle', prix: 50000 },
+              { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 23000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Marabout ★★★',
-        note: 'Demi-pension · Piscine intérieure chauffée · Familial, emplacement idéal',
+        note: 'Demi-pension · Piscine intérieure · Familial avec un excellent emplacement',
         periods: [
           {
-            label: 'Tarifs par personne',
+            label: 'Départ 01 : Du 17 au 24 décembre 2026',
             tarifs: [
-              { label: 'Adulte par personne', prix: 33000 },
-              { label: 'Chambre individuelle', prix: 45000 },
-              { label: '1er enfant < 12 ans sans siège', texte: 'Gratuit' },
-              { label: '2ème enfant < 12 ans', prix: 20000 }
+              { label: 'Adulte par personne', prix: 40000 },
+              { label: 'Chambre individuelle', prix: 50000 },
+              { label: '1er enfant < 6 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 25000 }
+            ]
+          },
+          {
+            label: 'Départ 02 : Du 25 décembre 2026 au 01 janvier 2027',
+            tarifs: [
+              { label: 'Adulte par personne', prix: 48000 },
+              { label: 'Chambre individuelle', prix: 58000 },
+              { label: '1er enfant < 6 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 29000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Hannibal Palace ★★★★',
-        note: 'Demi-pension · Piscine intérieure chauffée · Emplacement exceptionnel à Port El Kantaoui',
+        note: 'Demi-pension · Piscine intérieure · Excellent emplacement à Port El Kantaoui',
         periods: [
           {
-            label: 'Tarifs par personne',
+            label: 'Départ 01 : Du 17 au 24 décembre 2026',
             tarifs: [
-              { label: 'Adulte par personne', prix: 34000 },
-              { label: 'Chambre individuelle', prix: 44000 },
-              { label: '1er enfant < 4 ans sans siège', texte: 'Gratuit' },
-              { label: '2ème enfant 4 à 12 ans', prix: 22000 }
+              { label: 'Adulte par personne', prix: 40000 },
+              { label: 'Chambre individuelle', prix: 53000 },
+              { label: '1er enfant < 3 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant de 3 à 12 ans', prix: 25000 }
             ]
-          }
-        ]
-      },
-      {
-        title: 'Hôtel Kanta Resort ★★★★',
-        note: 'Demi-pension · Piscine intérieure chauffée · Familial, emplacement idéal',
-        periods: [
+          },
           {
-            label: 'Tarifs par personne',
+            label: 'Départ 02 : Du 25 décembre 2026 au 01 janvier 2027',
+            note: 'À noter : le 31 décembre, l’hôtel sert uniquement le petit-déjeuner (pas de dîner ce soir-là).',
             tarifs: [
-              { label: 'Adulte par personne', prix: 36000 },
-              { label: 'Chambre individuelle', prix: 48000 },
-              { label: '1er enfant < 6 ans sans siège', texte: 'Gratuit' },
-              { label: '2ème enfant < 12 ans', prix: 25000 }
+              { label: 'Adulte par personne', prix: 44000 },
+              { label: 'Chambre individuelle', prix: 55000 },
+              { label: '1er enfant < 3 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant de 3 à 12 ans', prix: 28000 }
             ]
           }
         ]
       },
       {
         title: 'Hôtel Golf Résidence ★★★★',
-        note: 'Demi-pension · Piscine intérieure chauffée · Familial, emplacement idéal',
+        note: 'Demi-pension · Piscine intérieure · Familial avec un excellent emplacement',
         periods: [
           {
-            label: 'Tarifs par personne',
+            label: 'Départ 01 : Du 17 au 24 décembre 2026',
             tarifs: [
-              { label: 'Adulte par personne', prix: 38000 },
-              { label: 'Chambre individuelle', prix: 53000 },
+              { label: 'Adulte par personne', prix: 45000 },
+              { label: 'Chambre individuelle', prix: 58000 },
               { label: '1er enfant < 6 ans sans siège', texte: 'Gratuit' },
-              { label: '2ème enfant < 12 ans', prix: 25000 }
+              { label: '2ème enfant < 12 ans', prix: 28000 }
+            ]
+          }
+        ]
+      },
+      {
+        title: 'Hôtel Orient Palace ★★★★',
+        note: 'Demi-pension · Piscine intérieure · 100 % familial, directement sur la plage',
+        periods: [
+          {
+            label: 'Départ 01 : Du 17 au 24 décembre 2026',
+            tarifs: [
+              { label: 'Adulte par personne', prix: 48000 },
+              { label: 'Chambre individuelle', prix: 63000 },
+              { label: '1er enfant < 6 ans sans siège', texte: 'Gratuit' },
+              { label: '2ème enfant < 12 ans', prix: 27000 }
             ]
           }
         ]
       }
     ],
     hotels: [
-      {
-        nom: 'Sol Palmeras',
-        ville: 'Sousse',
-        etoiles: 3,
-        formule: 'Demi-pension',
-        images: ['assets/img/hotels/sol-palmeras-1.jpg', 'assets/img/hotels/sol-palmeras-2.jpg']
-      },
-      {
-        nom: 'Tree House Resort',
-        ville: 'Sousse',
-        etoiles: 3,
-        formule: 'Demi-pension',
-        images: ['assets/img/hotels/tree-house-1.jpg', 'assets/img/hotels/tree-house-2.jpg', 'assets/img/hotels/tree-house-3.jpg']
-      },
       {
         nom: 'Soviva Resort',
         ville: 'Sousse / Port El Kantaoui',
@@ -162,47 +142,47 @@ const OFFRES = [
         nom: 'Hôtel Marabout',
         ville: 'Sousse',
         etoiles: 3,
-        formule: 'Demi-pension · Piscine couverte',
+        formule: 'Demi-pension · Piscine intérieure',
         images: ['assets/img/hotels/marabout-2.jpg', 'assets/img/hotels/marabout-3.jpg', 'assets/img/hotels/marabout-4.jpg']
       },
       {
         nom: 'Hannibal Palace',
         ville: 'Port El Kantaoui',
         etoiles: 4,
-        formule: 'Demi-pension · Piscine couverte',
+        formule: 'Demi-pension · Piscine intérieure',
         images: ['assets/img/hotels/hannibal-palace.jpg']
-      },
-      {
-        nom: 'Hôtel Kanta Resort',
-        ville: 'Port El Kantaoui',
-        etoiles: 4,
-        formule: 'Demi-pension · Piscine couverte',
-        images: ['assets/img/hotels/kanta-resort-1.jpg', 'assets/img/hotels/kanta-resort-2.jpg', 'assets/img/hotels/kanta-resort-3.jpg']
       },
       {
         nom: 'Golf Résidence',
         ville: 'Port El Kantaoui',
         etoiles: 4,
-        formule: 'Demi-pension · Piscine couverte',
+        formule: 'Demi-pension · Piscine intérieure',
         images: ['assets/img/hotels/golf-residence-1.jpg', 'assets/img/hotels/golf-residence-2.jpg']
+      },
+      {
+        nom: 'Orient Palace',
+        ville: 'Sousse — Pieds dans l’eau',
+        etoiles: 4,
+        formule: 'Demi-pension · Piscine intérieure · 100 % familial',
+        images: ['assets/img/hotels/orient-palace.jpg']
       }
     ],
-    voyageurs: 'Voyage organisé par bus tout confort',
-    resume: 'Séjour de 5 nuits / 7 jours en Tunisie avec choix parmi 7 hôtels 3★ et 4★, demi-pension, excursions et départs d’Alger et Sétif.',
-    description: "Voyage organisé en Tunisie — Sousse et Hammamet pour une durée de 5 nuits / 7 jours complets. Séjour confortable dans des hôtels 3 et 4 étoiles en formule demi-pension avec piscines couvertes chauffées, transport aller-retour en autocars modernes tout confort et climatisés, accompagnateur représentant notre agence durant tout le voyage.\n\nDéparts d’Alger et de Sétif en passant par Bouira, Bordj Bou Arreridj, Constantine, Skikda, Annaba et El Tarf.\nPossibilité de verser un acompte de 10 000 DA pour confirmer votre réservation, le solde le jour du départ.",
+    voyageurs: 'Vacances d’hiver en bus tout confort (familles, enfants & amis)',
+    resume: 'Vacances d’hiver à Sousse par bus (17 & 25 déc.) : 6 nuits / 7 jours en demi-pension, 5 hôtels 3★ et 4★ au choix et excursions gratuites.',
+    description: "Profitez des vacances d’hiver à Sousse et Hammamet pour un séjour de 6 nuits / 7 jours complets par bus tout confort avec Access Tourisme ! Choisissez parmi 5 hôtels 3★ et 4★ réputés (Soviva Resort, Hôtel Marabout, Hannibal Palace, Golf Résidence et Orient Palace) en formule demi-pension (petit-déjeuner et dîner), avec piscines intérieures et sorties ludiques pour familles, enfants et amis.\n\nDéparts d’Alger (Birkhadem) et de Sétif en passant par Bouira, Bordj Bou Arréridj, Constantine, Skikda, Annaba et El Tarf.\nConfirmez votre réservation avec un acompte de 10 000 DA (en agence ou à distance par CCP / BaridiMob), et réglez le reste le jour du départ.",
     inclus: [
-      'Hébergement 5 nuits / 7 jours complets dans l’hôtel sélectionné',
-      'Demi-pension (petit-déjeuner et dîner) selon l’hôtel choisi',
-      'Transport aller-retour en autocar grand tourisme moderne et climatisé',
-      'Accompagnateur et guide représentant Access Tourisme durant tout le séjour',
-      'Excursions et sorties touristiques gratuites incluses au programme :',
-      '• Visite de la ville artisanale de Nabeul (poterie et marchés traditionnels)',
-      '• Promenade dans la médina historique de Sousse (Blad El Arabi)',
-      '• Découverte de la marina et de la station balnéaire de Yasmine Hammamet'
+      'Hébergement 6 nuits / 7 jours complets dans l’hôtel sélectionné',
+      'Formule demi-pension (petit-déjeuner et dîner ; à l’Hannibal Palace le 31 décembre, seul le petit-déjeuner est servi)',
+      'Transport aller-retour en autocars touristiques modernes et climatisés',
+      'Accompagnateur et représentant d’Access Tourisme tout au long du voyage aller-retour',
+      'Sorties touristiques gratuites incluses au programme :',
+      '• Visite de la ville de Nabeul',
+      '• Promenade dans la médina de Sousse (Blad El Arabi)',
+      '• Découverte de la station balnéaire de Yasmine Hammamet'
     ],
     nonInclus: [
-      'Balade en mer à bord du bateau pirate (en option)',
-      'Entrée au parc d’attractions Carthage Land Hammamet (en option)',
+      'Croisière en mer à bord du bateau pirate (en option)',
+      'Entrée au parc d’attractions « Carthage Land Hammamet » (en option)',
       'Excursion à Sidi Bou Saïd et Tunis capitale (en option)',
       'Dépenses personnelles et boissons'
     ],
@@ -210,22 +190,22 @@ const OFFRES = [
       {
         jour: 'Jour 1',
         titre: 'Départ vers la Tunisie',
-        detail: 'Départ d’Alger et de Sétif avec ramassage le long de l’axe autoroutier est-ouest (Bouira, Bordj Bou Arreridj, Constantine, Skikda, Annaba, El Tarf). Passage des formalités frontalières dans une ambiance conviviale avec l’assistance de notre représentant.'
+        detail: 'Départ d’Alger et de Sétif via Bouira, Bordj Bou Arréridj, Constantine, Skikda, Annaba et El Tarf à bord de nos autocars modernes et climatisés avec l’accompagnement de notre représentant.'
       },
       {
         jour: 'Jours 2 à 6',
-        titre: 'Séjour détente, hôtel & excursions',
-        detail: 'Arrivée à Sousse, installation dans vos chambres selon l’hôtel retenu. Profitez de la formule demi-pension et des piscines couvertes chauffées. Sorties gratuites incluses pour visiter Nabeul, la vieille ville de Sousse (Blad El Arabi) et Yasmine Hammamet, avec possibilité de participer aux activités optionnelles (croisière bateau pirate, Carthage Land, Sidi Bou Saïd).'
+        titre: 'Séjour détente en demi-pension & Sorties gratuites',
+        detail: 'Installation à Sousse dans l’hôtel choisi (Soviva Resort, Marabout, Hannibal Palace, Golf Résidence ou Orient Palace). Profitez des piscines intérieures et des animations hivernales. Sorties gratuites incluses à Nabeul, dans la médina de Sousse (Blad El Arabi) et à Yasmine Hammamet, plus excursions optionnelles (bateau pirate, Carthage Land, Sidi Bou Saïd & Tunis).'
       },
       {
         jour: 'Jour 7',
         titre: 'Retour en Algérie',
-        detail: 'Check-out de l’hôtel et prise en charge pour le trajet retour vers l’Algérie dans nos autocars climatisés avec plein de magnifiques souvenirs.'
+        detail: 'Libération des chambres et retour par bus tout confort vers Sétif et Alger avec de beaux souvenirs en famille ou entre amis.'
       }
     ],
     infos: {
       visa: 'Sans visa pour les ressortissants algériens (passeport en cours de validité).',
-      aPrevoir: 'Inscriptions faciles par WhatsApp : acompte de 10 000 DA par CCP ou BaridiMob sans besoin de vous déplacer. Réservations : +213 561 63 26 26.'
+      aPrevoir: 'Acompte de 10 000 DA pour confirmer la réservation (en agence ou via CCP / BaridiMob), solde le jour du départ. Réservations WhatsApp : +213 561 63 26 26.'
     },
     populaire: true
   },
